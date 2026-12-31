@@ -11,7 +11,7 @@ body{
     position: relative;
     top: 60px;
     opacity: 95%;
-    box-shadow: 5px 5px brown;
+    box-shadow: 10px 10px 30px brown;
     background-color: azure;
     
  
@@ -23,6 +23,7 @@ body{
     height: 560px;
     margin-top: 9px;
     bottom: 5%;
+    
    
     
 }
@@ -51,6 +52,7 @@ text-align: center;
     height: 590px;
     left: 51%;
     bottom: 1%;
+    
 
 }
 
@@ -69,6 +71,8 @@ text-align: center;
     width: 100%;
     height: 100%;
     border-radius: 10px;
+    box-shadow: 2px 2px 30px rgb(0, 0, 0);
+    
     
     
 }
